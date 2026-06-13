@@ -8,6 +8,21 @@ An exploratory data analysis project on 8,700+ real estate listings to clean the
 
 ---
 
+## Table of Contents
+
+- [Overview](#overview)
+- [Problem Statement](#problem-statement)
+- [Dataset](#dataset)
+- [Tools and Technologies](#tools-and-technologies)
+- [Methods](#methods)
+- [Visuals](#visuals)
+- [Key Insights](#key-insights)
+- [Notebook Structure ](#notebook-structure)
+- [How to Run This Project?](#how-to-run-this-project)
+- [Results & Conclusion](#results--conclusion)
+- [Future Work](#future-work)
+- [Author & Contact](#author--contact)
+
 ## Overview
 
 This project explores a real estate dataset containing thousands of property listings. The goal is to clean messy data, handle missing values and outliers, and visualize patterns that affect property prices.
@@ -104,12 +119,26 @@ The dataset contains 8,701 property listings with 12 columns.
 
 ### 1 Average list price of properties
 ![Average list price of properties](Visuals/average_list_price.png)
+
+### 2 Average Price with garage vs no garage
 ![Average Price with garage vs no garage](Visuals/average_price.png)
+
+### 3 Correlation Heatmap by Numeric values
 ![Correlation Heatmap by Numeric values](Visuals/correlation_heatmap.png)
+
+### 4 Distribution of list Price
 ![Distribution of list Price](Visuals/distribution_of_listPrice.png)
-![List Price vs Squarefoot](Visuals/listprice_vs_squarefoot.png)
+
+### 5 List price vs Square footage
+![List price vs Square footage](Visuals/listprice_vs_squarefoot.png)
+
+### 6 Number of properties by decade built
 ![Number of properties by decade built](Visuals/no_of_properties_by_decade_built.png)
+
+### 7 Number of Properties by Type
 ![Number of Properties by Type](Visuals/no_of_properties_by_type.png)
+
+
 ## Key Insights
 
 ### Data Quality
@@ -130,7 +159,7 @@ The dataset contains 8,701 property listings with 12 columns.
 
 ---
 
-## Notebook Structure (Step by Step)
+## Notebook Structure 
 
 1. Load Data and First Look
 2. Check Missing Values
